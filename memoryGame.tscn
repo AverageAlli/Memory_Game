@@ -1,0 +1,61 @@
+[gd_scene load_steps=6 format=3 uid="uid://dbl0hcy34yu76"]
+
+[ext_resource type="Script" uid="uid://cgtfe4env3v4c" path="res://memory/memory_game.gd" id="1_05eic"]
+[ext_resource type="PackedScene" uid="uid://bcxdgxwdsce7x" path="res://memory/card.tscn" id="1_umsxk"]
+[ext_resource type="Texture2D" uid="uid://m3yoe7j72dqv" path="res://memory/card_diamonds_04.png" id="2_05eic"]
+[ext_resource type="Texture2D" uid="uid://cvbhop5wy27ff" path="res://memory/card_clubs_A.png" id="3_4ywl8"]
+[ext_resource type="Texture2D" uid="uid://dxt0uansuvfxg" path="res://memory/card_hearts_03.png" id="4_hqh51"]
+
+[node name="MemoryGame" type="Node2D"]
+script = ExtResource("1_05eic")
+
+[node name="GameMain" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="GameMain"]
+layout_mode = 0
+offset_right = 182.0
+offset_bottom = 150.0
+columns = 3
+
+[node name="Card" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+
+[node name="Card2" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+card_front = ExtResource("2_05eic")
+card_value = "4diamonds"
+
+[node name="Card3" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+card_front = ExtResource("3_4ywl8")
+card_value = "Aclubs"
+
+[node name="Card4" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+card_front = ExtResource("3_4ywl8")
+card_value = "Aclubs"
+
+[node name="Card5" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+card_front = ExtResource("2_05eic")
+card_value = "4diamonds"
+
+[node name="Card6" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+card_front = ExtResource("4_hqh51")
+card_value = "3hearts"
+
+[node name="Card7" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+
+[node name="Card8" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
+card_front = ExtResource("4_hqh51")
+card_value = "3hearts"
+
+[node name="Card9" parent="GameMain/GridContainer" instance=ExtResource("1_umsxk")]
+layout_mode = 2
